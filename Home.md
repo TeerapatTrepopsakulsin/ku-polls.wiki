@@ -1,7 +1,7 @@
 Welcome to the ku-polls wiki!
 # Project Documents
 
-[Vision and Scope](https://github.com/TeerapatTrepopsakulsin/ku-polls/wiki/Vision)
+[Vision and Scope](https://github.com/TeerapatTrepopsakulsin/ku-polls/wiki/Vision-and-Scope)
 
 [Requirements](https://github.com/TeerapatTrepopsakulsin/ku-polls/wiki/Requirements)
 
