@@ -2,3 +2,7 @@ Welcome to the ku-polls wiki!
 # Project Documents
 
 [Vision](https://github.com/TeerapatTrepopsakulsin/ku-polls/wiki/Vision)
+
+[Requirements](https://github.com/TeerapatTrepopsakulsin/ku-polls/wiki/Requirements)
+
+[Project Plan](https://github.com/TeerapatTrepopsakulsin/ku-polls/wiki/Project%20Plan)
