@@ -1,5 +1,10 @@
+# KU Polls Requirements
+
+Author:  Teerapat Trepopsakulsin     
+Revised: 21-8-2024
+
 ## Functional
-1. Poll or survey questions have multiple choices where the respondent chooses one. Each poll question should have *its own specific start and end date* (the polling period). If not specified then a poll remains open indefinitely.
+1. Poll or survey questions have multiple choices, with the respondent choosing one. Each poll question should have *its own specific start and end date* (the polling period). If not specified then a poll remains open indefinitely.
 2. Authenticated users can submit a response to any poll question during the polling period.
 3. A user should revisit a poll page to view his/her response and should change it during the polling period.
 4. No responses or changes to a response are allowed after a poll's end date.
