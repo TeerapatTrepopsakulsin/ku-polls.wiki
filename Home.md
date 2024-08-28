@@ -1,7 +1,7 @@
 Welcome to the ku-polls wiki!
 # Project Documents
 
-[Vision and Scope](../Vision-and-Scope)
+[Vision and Scope](../wiki/Vision-and-Scope)
 
 [Requirements](../Requirements)
 
