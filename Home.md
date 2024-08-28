@@ -7,5 +7,7 @@ Welcome to the ku-polls wiki!
 
 [Project Plan](../wiki/Project%20Plan)
 
+[Domain Class Diagram](../wiki/Domain%20Class%20Diagram)
+
 ### Iteration plan
 [Iteration 1 Plan](../wiki/Iteration-1-Plan)
