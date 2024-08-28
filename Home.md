@@ -1,11 +1,11 @@
 Welcome to the ku-polls wiki!
 # Project Documents
 
-[Vision and Scope](../../wiki/Vision-and-Scope)
+[Vision and Scope](../Vision-and-Scope)
 
-[Requirements](../../wiki/Requirements)
+[Requirements](../Requirements)
 
-[Project Plan](../../wiki/Project%20Plan)
+[Project Plan](../Project%20Plan)
 
 ### Iteration plan
-[Iteration 1 Plan](../../wiki/Iteration-1-Plan)
+[Iteration 1 Plan](../Iteration-1-Plan)
