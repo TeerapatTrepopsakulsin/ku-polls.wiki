@@ -3,7 +3,7 @@
 Author:  Teerapat Trepopsakulsin     
 Revised: 28-8-2024
 
-## Intial Domain Model
+## Initial Domain Model
 ### Diagram
 ![image](https://github.com/user-attachments/assets/90aefb1b-2ff7-4ab3-bc11-18a9394cd0bc)
 
