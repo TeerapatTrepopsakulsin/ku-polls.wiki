@@ -26,6 +26,6 @@ How to count the votes for a given choice
 ```
 def votes(choice: Choice) -> int:
     """Return the total number of votes for a choice."""
-    return self.filter(choice=choice).count()
+    return self.objects.filter(choice=choice).count()
 ```
     
