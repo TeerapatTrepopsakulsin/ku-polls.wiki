@@ -19,4 +19,4 @@ Choice: A single choice that is a response to the specific question. Many choice
 Question: The Polls question in the app.   
 Choice: A single choice that is a response to the specific question. Many choices can be a response to the same question.
 Vote: Represent vote for each choice.    
-User: User can select a choice as they want. A User can have more than 1 selected choice up to how many questions have they voted on.
+User: User can vote as they want. A User can have more than 1 vote up to how many questions have they voted on.
