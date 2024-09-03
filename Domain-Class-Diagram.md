@@ -13,7 +13,8 @@ Choice: A single choice that is a response to the specific question. Many choice
 
 ## Iteration 3 Domain Model
 ### Diagram
-![image](https://github.com/user-attachments/assets/97f40c72-1099-4ca2-81e1-715559cdcca7)
+![image](https://github.com/user-attachments/assets/e6a5b563-8b2e-492f-b342-d141ef195ff8)
+
 
 ### Description
 Question: The Polls question in the app.   
@@ -25,6 +26,6 @@ How to count the votes for a given choice
 ```
 def votes(choice: Choice) -> int:
     """Return the total number of votes for a choice."""
-    choice.filter().count()
+    return self.filter(choice=choice).count()
 ```
     
