@@ -18,5 +18,13 @@ Choice: A single choice that is a response to the specific question. Many choice
 ### Description
 Question: The Polls question in the app.   
 Choice: A single choice that is a response to the specific question. Many choices can be a response to the same question.
-Vote: Represent vote for each choice.    
+Vote: Represent vote for each choice.        
 User: User can vote as they want. A User can have more than 1 vote up to how many questions have they voted on.
+
+How to count the votes for a given choice
+```
+def votes(choice: Choice) -> int:
+    """Return the total number of votes for a choice."""
+    choice.filter().count()
+```
+    
