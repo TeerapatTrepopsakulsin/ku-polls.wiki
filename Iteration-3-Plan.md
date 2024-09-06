@@ -1,4 +1,4 @@
-# KU Polls Iteration 1 Plan
+# KU Polls Iteration 3 Plan
 Duration: 2-9-2024 - 8-9-2024
 
 Author:  Teerapat Trepopsakulsin     
