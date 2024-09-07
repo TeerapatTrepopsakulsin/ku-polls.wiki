@@ -2,13 +2,14 @@
 Duration: 2-9-2024 - 8-9-2024
 
 Author:  Teerapat Trepopsakulsin     
-Revised: 6-9-2024
+Revised: 7-9-2024
 
 ## Goal
-To be added.
+To implement an authentication system and improve the model class quality.
 
 ## Milestone
-To be added.
+1. The authentication system and users voting behavior are working.
+2. The Vote model is implemented.
 
 ## Features
 1. A visitor must authenticate (log in) in order to submit a vote or change his vote(s).
@@ -20,4 +21,8 @@ To be added.
 7. A link for “Login” or “Logout” is shown on all web pages.
 
 ## Acceptance Criteria
-To be added.
+1. Demo users should be able to log in or log out from any page.
+2. Users can only submit 1 vote per poll but can change it anytime before the end date.
+3. Text appears in the app showing the current vote.
+4. Log messages appear in the console when users log in, log out, or submit a vote.
+5. All unit tests are passed.
