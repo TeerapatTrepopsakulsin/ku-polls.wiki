@@ -5,7 +5,7 @@ Author:  Teerapat Trepopsakulsin
 Revised: 11-9-2024
 
 ## Goal
-To be added.
+To produce a good quality app that others can install and run.
 
 ## Milestone
 To be added.
