@@ -15,3 +15,5 @@ Welcome to the ku-polls wiki!
 [Iteration 2 Plan](../wiki/Iteration-2-Plan)
 
 [Iteration 3 Plan](../wiki/Iteration-3-Plan)
+
+[Iteration 4 Plan](../wiki/Iteration-4-Plan)
