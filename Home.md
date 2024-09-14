@@ -9,6 +9,8 @@ Welcome to the ku-polls wiki!
 
 [Domain Class Diagram](../wiki/Domain%20Class%20Diagram)
 
+[Installation](../wiki/Installation)
+
 ### Iteration plan
 [Iteration 1 Plan](../wiki/Iteration-1-Plan)
 
