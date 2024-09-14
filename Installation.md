@@ -25,22 +25,22 @@ Once done, do the following in the directory where you placed the project files.
 3. Create a virtualenv subdirectory named ```env``` and activate it.
 
 
-- Create a virtualenv subdirectory
+    - Create a virtualenv subdirectory
 
-    ```
-    virtualenv env
-    ```
-- Activate the virtualenv    
+        ```
+        virtualenv env
+        ```
+    - Activate the virtualenv    
     
-    > Linux and MacOS:
-    ```
-    source env/bin/activate
-    ```
+        > Linux and MacOS:
+        ```
+        source env/bin/activate
+        ```
 
-    > MS Windows:
-    ```
-    env\Scripts\activate
-    ```
+        > MS Windows:
+        ```
+        env\Scripts\activate
+        ```
 
 
 4. Install required packages inside the virtualenv.
@@ -52,33 +52,34 @@ Once done, do the following in the directory where you placed the project files.
 5. In the project root directory, copy ```sample.env``` to ```.env``` (file name begins with "."). Then edit ```.env``` and set values of these variables as desired.     
 Some recommendations are already included in the ```sample.env```.   
  
-- This is example ```.env```
+    - This is example ```.env```
 
-    ```
-    SECRET_KEY=random-secret-key
-    DEBUG=False
-    ALLOWED_HOSTS=localhost,127.0.0.1, testserver
-    TIME_ZONE=Asia/Bangkok
-    ```
+        ```
+        SECRET_KEY=random-secret-key
+        DEBUG=False
+        ALLOWED_HOSTS=localhost,127.0.0.1, testserver
+        TIME_ZONE=Asia/Bangkok
+        ```
 
 6. Run migrations to initialize the database.
 
     ```
     python manage.py migrate
     ```
+
 7. Import data for some initial polls and users. You can choose the data to download.
-- Download Question and Choice data:
-    ```
-    python manage.py loaddata data/polls-v4.json
-    ```
-- Download Users data:
-    ```
-    python manage.py loaddata data/users.json
-    ```
-- Download Vote data:
-    ```
-    python manage.py loaddata data/votes-v4.json
-    ```
+    - Download Question and Choice data:
+        ```
+        python manage.py loaddata data/polls-v4.json
+        ```
+    - Download Users data:
+        ```
+        python manage.py loaddata data/users.json
+        ```
+    - Download Vote data:
+        ```
+        python manage.py loaddata data/votes-v4.json
+        ```
 8. Exit the virtualenv.
 
     ```
