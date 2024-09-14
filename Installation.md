@@ -1,3 +1,7 @@
+# KU Polls Installation instructions
+Author:  Teerapat Trepopsakulsin     
+Revised: 14-9-2024
+
 ## Install and Configure the Application
 Download the code to a local directory. (One possible method is using ```git clone https://github.com/TeerapatTrepopsakulsin/ku-polls.git```).  
        
@@ -79,3 +83,9 @@ Some recommendations are already included in the ```sample.env```.
 ```
     deactivate
 ```
+
+## Run tests
+Run unittests in your project files directory:
+```
+    python manage.py test
+````
