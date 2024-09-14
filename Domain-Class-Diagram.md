@@ -1,7 +1,7 @@
 # KU Polls Domain Class Diagram
 
 Author:  Teerapat Trepopsakulsin     
-Revised: 28-8-2024
+Revised: 14-9-2024
 
 ## Initial Domain Model
 ### Diagram
