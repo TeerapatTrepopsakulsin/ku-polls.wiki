@@ -6,7 +6,7 @@ Revised: 14-9-2024
 Download the code to a local directory.    
 (One possible method is using ```git clone https://github.com/TeerapatTrepopsakulsin/ku-polls.git```).  
        
-Once done, do the following in the directory where you placed the project files.    
+Once done, do the following in the directory where you placed the project files. (Initially, ```ku-polls```)
 
 
 
