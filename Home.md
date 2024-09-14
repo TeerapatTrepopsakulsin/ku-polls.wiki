@@ -11,6 +11,8 @@ Welcome to the ku-polls wiki!
 
 [Installation](../wiki/Installation)
 
+[Running the Application](../wiki/Running-the-Application)
+
 ### Iteration plan
 [Iteration 1 Plan](../wiki/Iteration-1-Plan)
 
