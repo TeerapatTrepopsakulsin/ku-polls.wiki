@@ -87,6 +87,7 @@ Some recommendations are already included in the ```sample.env```.
 
 ## Run tests
 Run unittests in your project files directory:
-    ```
+
+    
     python manage.py test
-    ```
+    
