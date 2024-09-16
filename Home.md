@@ -1,4 +1,4 @@
-Welcome to the ku-polls wiki!
+Welcome to the KU Polls wiki!
 # Project Documents
 
 [Vision and Scope](../wiki/Vision-and-Scope)
